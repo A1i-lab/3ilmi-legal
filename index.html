@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3ilmi</title>
+<style>
+:root {
+  --ink: #1C1A26; --muted: #5A5468; --line: #E4DFD6; --paper: #FBF9F5; --card: #FFFFFF; --accent: #5B3BC4;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #F2EFE9; --muted: #A9A2B8; --line: #332E42; --paper: #16141F; --card: #1E1B2A; --accent: #A58BFF; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.75; font-size: 17px;
+}
+main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+header { border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; margin-bottom: 2rem; }
+.brand { font-size: 1.6rem; font-weight: 800; color: var(--accent); letter-spacing: -0.01em; }
+h1 { font-size: 1.5rem; margin: 0.4rem 0 0; }
+h2 { font-size: 1.15rem; margin: 2.25rem 0 0.6rem; }
+p, li { color: var(--ink); }
+.muted { color: var(--muted); font-size: 0.95rem; }
+ul { padding-inline-start: 1.3rem; }
+li { margin: 0.35rem 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.15rem; margin: 1.25rem 0; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0 2rem; }
+section[lang="en"] { direction: ltr; text-align: left; }
+section[lang="ar"] { direction: rtl; text-align: right; }
+footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">3ilmi</div>
+<h1>تطبيق 3ilmi</h1>
+<p class="muted">المستندات العامة</p>
+<p class="muted">3ilmi public documents</p>
+</header>
+<section lang="ar">
+<p>3ilmi تطبيق مذاكرة لطلاب المرحلة الثانوية العلمية في السودان، يعمل دون إنترنت وبلا إعلانات.</p>
+<ul>
+<li><a href="privacy/">سياسة الخصوصية</a></li>
+<li><a href="whatsapp/">قواعد مجموعات واتساب</a></li>
+</ul>
+<p>للتواصل: <a href="mailto:aliabdelhamid949@gmail.com">aliabdelhamid949@gmail.com</a></p>
+</section>
+<hr>
+<section lang="en">
+<p>3ilmi is an offline, ad-free study app for Sudanese secondary-school science students.</p>
+<ul>
+<li><a href="privacy/">Privacy policy</a></li>
+<li><a href="whatsapp/">WhatsApp group rules</a></li>
+</ul>
+<p>Contact: <a href="mailto:aliabdelhamid949@gmail.com">aliabdelhamid949@gmail.com</a></p>
+</section>
+<footer class="muted"><p>A1i</p></footer>
+</main>
+</body>
+</html>
